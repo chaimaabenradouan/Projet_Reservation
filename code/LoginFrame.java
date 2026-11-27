@@ -2,7 +2,7 @@ import javax.swing.*;
 import java.awt.*;
 
 public class LoginFrame extends JFrame {
-    JTextField email = new JTextField("admin@test.com");
+    JTextField email = new JTextField();
     JPasswordField mdp = new JPasswordField();
 
     public LoginFrame() {
